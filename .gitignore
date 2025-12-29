@@ -1,0 +1,32 @@
+# --- Python Environment ---
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# --- API Keys & Credentials ---
+.env
+.flaskenv
+secrets.toml
+credentials.json
+
+# --- Project Specific Data ---
+# We ignore the uploaded PDFs and PPTs to keep the repo clean
+data/uploads/*
+# But we keep the directory structure
+!data/uploads/.gitkeep
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs & Temp ---
+*.log
+tmp/
+temp/
+.langchain/

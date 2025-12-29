@@ -1,0 +1,10 @@
+langgraph
+langchain-google-genai
+langchain-community
+tavily-python
+python-pptx
+python-dotenv
+streamlit
+pillow
+pdf2image
+PyMuPDF
